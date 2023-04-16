@@ -14,11 +14,11 @@ You can play with another person on the same device. Players will make their mov
 ## UI
 The program has a poor UI and it only uses the command line as its user interface. The chess board is shown by underscores_ and pipes|. The board also has numbers and letters to identify the ranks and files.  
 The pieces are described by two characters as the first one being the color of the piece (lowercase) and the second one showing the type of the piece (uppercase). 
-For example white`s Pawn is wP and black`s Knight is bN. Empty squares are shown by spaces.
+For example white's Pawn is wP and black's Knight is bN. Empty squares are shown by spaces.
 
 ## Move Format
-To make a move, first you should type the position of the piece you want to move, then you should type the position which your piece wants to go to (e.g. "e2e4"). For castling you should just type the normal moves like "0-0" and "0-0-0" for short and long castling respectively. To promote a pawn, simply type the move like it`s a normal move and then type the piece you want to bring into the game (e.g. "f7f8Q" to promote to a Queen).  
-I`ll put a short piece of a game and its translation for this program:
+To make a move, first you should type the position of the piece you want to move, then you should type the position which your piece wants to go to (e.g. "e2e4"). For castling you should just type the normal moves like "0-0" and "0-0-0" for short and long castling respectively. To promote a pawn, simply type the move like it's a normal move and then type the piece you want to bring into the game (e.g. "f7f8Q" to promote to a Queen).  
+I'll put a short piece of a game and its translation for this program:
 
 Normal moves:  
 1. e4 e5  
