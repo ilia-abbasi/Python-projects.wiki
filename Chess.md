@@ -4,12 +4,12 @@
 In this section you should choose the gamemode.  
 You can either choose (Player vs Computer) to play with the level 0 computer or (Player vs Player) to play with another person on the same device.
 
-## VS Computer
+## vs Computer
 Computer has only one difficulty which is level 0. It means that the computer will always play a random legal move, without calculating anything.  
 You can choose your color before starting the game in this gamemode.
 
-## VS Player
-You can play with another person on the same device. Players will their moves respectively.
+## vs Player
+You can play with another person on the same device. Players will make their moves respectively.
 
 ## UI
 The program has a poor UI and it only uses the command line as its user interface. The chess board is shown by underscores_ and pipes|. The board also has numbers and letters to identify the ranks and files.  
