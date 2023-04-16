@@ -8,9 +8,9 @@ The explanation for the code of each program is written at the end of its wiki p
 
 ## Reference
 
-* [[Chess|chess]]
-* [[XO|xo]]
-* [[Equation Solver|equation-solver]]
-* [[Linear Algebra Kit|lak]]
-* [[STH|sth]]
-* [[Employee manager|employee-manager]]
+* [[Chess|Chess]]
+* [[XO|XO]]
+* [[Equation Solver|Equation-Solver]]
+* [[Linear Algebra Kit|Linear-Algebra-Kit]]
+* [[STH|STH]]
+* [[Employee manager|Employee-manager]]
